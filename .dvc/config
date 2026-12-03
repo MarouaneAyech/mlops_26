@@ -4,5 +4,5 @@
     url = ../../dvc_storage
 ['remote "s3"']
     url = s3://immoscore/dvc
-    endpointurl = https://njrxrrprajfafnnixwme.storage.supabase.co/storage/v1/s3
+    endpointurl = https://qctalvzstoycrqffgyrg.storage.supabase.co/storage/v1/s3
     region = eu-west-1
